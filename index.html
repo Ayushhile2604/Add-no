@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Add Numbers</title>
+</head>
+<body>
+
+<input id="num1" type="number" placeholder="first number">
+<input id="num2" type="number" placeholder="second number">
+<button onclick="add()">Add</button>
+
+<h3>Result: <span id="result"></span></h3>
+
+<script>
+function add(){
+    let a = Number(document.getElementById("num1").value);
+    let b = Number(document.getElementById("num2").value);
+    document.getElementById("result").innerText = a + b;
+}
+</script>
+
+</body>
+</html>
